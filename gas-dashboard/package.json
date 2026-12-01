@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Gas optimization tracking dashboard for StellarStream",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "test": "vitest",
     "test:run": "vitest run",
     "measure": "node scripts/measure.js",
