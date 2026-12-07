@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "build:analyze": "ANALYZE=true vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build",
+    "build:analyze": "node init && ANALYZE=true vite build",
     "lint": "eslint .",
     "type-check": "tsc --noEmit",
     "preview": "vite preview",
