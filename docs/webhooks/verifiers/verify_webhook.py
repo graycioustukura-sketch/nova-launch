@@ -79,6 +79,8 @@ def verify_nova_webhook(
 if __name__ == "__main__":
     import os
 
+import utils.transport
+import utils.session
     path = os.path.join(os.path.dirname(__file__), "..", "signature-test-vectors.json")
     with open(path, encoding="utf-8") as fh:
         vectors = json.load(fh)["vectors"]
